@@ -125,7 +125,7 @@
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl22 Meyers Manx
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl21 Datsun 510 Wagon
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw29 1967 Jeepster Commando
-2021-02-19 09:38  ✔     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
+2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
 2021-01-18 11:08  ✔    1899.99    Hot Wheels Sürat Pistli Tır GVG37
 2021-01-18 11:08  ✔     599.99    Hot Wheels Köpek Balığı Taşıyıcı GVG36
 2020-05-14 12:48  ✔     449.99  * Hot Wheels Car Culture Arabalar FPY86 - Jbk72 Subaru Brat
@@ -191,7 +191,6 @@
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn77 Toyota Supra Gr Pandem Widebody
 2026-08-06 08:38  ✘    3399.99    Hot Wheels Elite Serisi 94 Toyota Supra Mkiv Araba Yapım Seti 824 Parça JKG40
 2026-07-29 14:08  ✘    1299.99    Hot Wheels Desenli Çelik Matara 600 Ml 3821
-2026-07-17 11:03  ✘     399.99    Hot Wheels Beslenme Kabı 3879
 2026-07-17 08:53  ✘     599.99    Hot Wheels Kalem Kutusu 3532
 2026-07-17 08:53  ✘     899.99    Hot Wheels Beslenme Çantası 3531
 2026-07-10 09:13  ✘     170.00    Hot Wheels Dev Çıkartmalı Boyama Kitabı
@@ -447,6 +446,7 @@
 2021-10-26 08:58  ✘     599.99    Hot Wheels Color Reveal Renk Değiştiren Özel Araçlar HBN63 - Seri 1
 2021-08-06 17:03  ✘    5199.99    Hot Wheels Dev Ahtapot ile Araba Yıkama Oyun Seti GTT96
 2021-08-06 15:33  ✘    1999.99    Hot Wheels Zehirli Goril Saldırısı Oyun Seti GTT94
+2021-07-16 12:23  ✘    4099.99    Hot Wheels Mega Garaj Oyun Seti GTT95
 2021-07-16 12:23  ✘     999.99    Hot Wheels Kıvrılan Yarış Pisti GYX11
 2021-05-24 14:38  ✘      29.99    Hot Wheels Yara Bandı 10’lu
 2021-03-09 08:28  ✘    1999.00    Hot Wheels Dikey Uçuş Heyecanı Pist Seti GRW39
