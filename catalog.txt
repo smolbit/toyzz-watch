@@ -190,6 +190,7 @@
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn65 Honda Civic Type R Ek9
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn72 Porsche 911 Sc Rs
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn68 2023 Lamborghini Revuelto
+2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn73 2025 Ford Mustang Gtd
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn77 Toyota Supra Gr Pandem Widebody
 2026-08-06 08:38  ✘    3399.99    Hot Wheels Elite Serisi 94 Toyota Supra Mkiv Araba Yapım Seti 824 Parça JKG40
 2026-07-29 14:08  ✘    1299.99    Hot Wheels Desenli Çelik Matara 600 Ml 3821
@@ -333,6 +334,7 @@
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hpg25 Skulltimate
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hpg27 Skel-Rad
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Sky Shredder
+2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Beak Breaker
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hpg26 Vertibird Sk8
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hvk42 Just Wingin It
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Shred Nest
