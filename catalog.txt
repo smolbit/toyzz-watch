@@ -89,7 +89,6 @@
 2024-06-27 15:08  ✔     299.99    Hot Wheels Skate 2’li Retro Parmak Kaykayı HXL17 - Retro Rider Ve Rad Sk8'R
 2024-06-27 15:08  ✔     299.99    Hot Wheels Skate 2’li Retro Parmak Kaykayı HXL17 - Muscle Sk8 Ve Virtually Cool
 2024-06-27 15:03  ✔    3399.99    Hot Wheels Şehri Muhteşem Köpek Balığı Araba Yıkama Oyun Seti HTN82
-2024-02-23 15:13  ✔     799.00    Hot Wheels Ev Oyun Çadırı 
 2024-01-25 11:23  ✔     299.99  * Hot Wheels Pop Culture Die Cast Tekli Arabalar HXD63 - Hvj41 Hiway Hauler
 2023-11-28 11:13  ✔    1419.00    Hot Wheels Mini Monster Trucks Uzaktan Kumandalı Arabalar - Tiger Shark
 2023-11-28 11:13  ✔    1419.00    Hot Wheels Mini Monster Trucks Uzaktan Kumandalı Arabalar - Race Ace
@@ -191,7 +190,6 @@
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn65 Honda Civic Type R Ek9
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn72 Porsche 911 Sc Rs
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn68 2023 Lamborghini Revuelto
-2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn73 2025 Ford Mustang Gtd
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn77 Toyota Supra Gr Pandem Widebody
 2026-08-06 08:38  ✘    3399.99    Hot Wheels Elite Serisi 94 Toyota Supra Mkiv Araba Yapım Seti 824 Parça JKG40
 2026-07-29 14:08  ✘    1299.99    Hot Wheels Desenli Çelik Matara 600 Ml 3821
@@ -335,7 +333,6 @@
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hpg25 Skulltimate
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hpg27 Skel-Rad
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Sky Shredder
-2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Beak Breaker
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hpg26 Vertibird Sk8
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Hvk42 Just Wingin It
 2024-10-15 11:08  ✘     219.99    Hot Wheels Skate Neon Temalı Parmak Kaykay ve Ayakkabı Paketi HPG21 - Shred Nest
@@ -361,6 +358,7 @@
 2024-04-15 17:40  ✘    1299.99    MEGA Hot Wheels Bone Shaker HRY17
 2024-03-04 12:33  ✘    1999.99    Hot Wheels Monster Trucks Arenada Rhinomite Mücadelesi Oyun Seti HTP18
 2024-03-04 12:33  ✘    1399.99    MEGA Hot Wheels Cadillac ATS-V R HRY18
+2024-02-23 15:13  ✘     799.00    Hot Wheels Ev Oyun Çadırı 
 2024-02-20 15:28  ✘    1599.99    Hot Wheels Elektrikli Araç Şarj İstasyonu Oyun Seti HTN79
 2024-02-20 15:28  ✘     699.99    Hot Wheels RaceVerse 2'li Paket HRT55 - Shredder Ve Michelangelo
 2024-02-20 15:28  ✘     699.99    Hot Wheels RaceVerse 2'li Paket HRT55 - Skeletor Ve Heman
