@@ -125,7 +125,6 @@
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl22 Meyers Manx
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl21 Datsun 510 Wagon
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw29 1967 Jeepster Commando
-2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
 2021-01-18 11:08  ✔    1899.99    Hot Wheels Sürat Pistli Tır GVG37
 2021-01-18 11:08  ✔     599.99    Hot Wheels Köpek Balığı Taşıyıcı GVG36
 2020-05-14 12:48  ✔     449.99  * Hot Wheels Car Culture Arabalar FPY86 - Jbk72 Subaru Brat
@@ -191,6 +190,7 @@
 2026-08-06 08:58  ✘    1599.00    1:43 Hot Wheels Premium Arabalar HMD41 - Jcn77 Toyota Supra Gr Pandem Widebody
 2026-08-06 08:38  ✘    3399.99    Hot Wheels Elite Serisi 94 Toyota Supra Mkiv Araba Yapım Seti 824 Parça JKG40
 2026-07-29 14:08  ✘    1299.99    Hot Wheels Desenli Çelik Matara 600 Ml 3821
+2026-07-17 11:03  ✘     399.99    Hot Wheels Beslenme Kabı 3879
 2026-07-17 08:53  ✘     599.99    Hot Wheels Kalem Kutusu 3532
 2026-07-17 08:53  ✘     899.99    Hot Wheels Beslenme Çantası 3531
 2026-07-10 09:13  ✘     170.00    Hot Wheels Dev Çıkartmalı Boyama Kitabı
@@ -468,6 +468,7 @@
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw20 2015 Toyota Alphard
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Bone Shaker
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Mega Wrex
+2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
 2021-01-18 11:08  ✘    7999.99    Hot Wheels Robotik T-Rex Ultimate Garaj GJL14
 2020-12-07 14:53  ✘     179.99    24 + 35 + 54 + 70 Parça Puzzle : Hot Wheels
 2020-08-04 09:38  ✘    1799.99    Hot Wheels Maceraya Başlangıç Garajı 4 Katlı GNL70
