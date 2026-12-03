@@ -113,7 +113,6 @@
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Scorpion Flex Attack
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Htn78 Bat Loop Attack
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Ice Cream Swirl
-2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jbm62 Downtown Candy Shop
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jhl74 Downtown Police Tower
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jhl75 Downtown Tire Shop
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Burger Bite-Course Diner
@@ -426,6 +425,7 @@
 2022-02-15 15:18  ✘     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Express Car Wash
 2022-02-15 15:18  ✘     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Burger Drive-Thru
 2022-02-15 15:18  ✘     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Tune Up Shop
+2022-02-15 15:18  ✘     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jbm62 Downtown Candy Shop
 2022-02-15 15:17  ✘     699.99    Hot Wheels Pist Dünyası Seti HDN95
 2022-02-15 15:17  ✘    1049.00    Hot Wheels City Tekerlek Kulesi HDP02
 2022-02-15 15:17  ✘    2499.99    Hot Wheels Ejderhayla Mücadele Pisti HDP03
