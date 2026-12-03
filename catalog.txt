@@ -163,6 +163,7 @@
 2013-04-19 12:52  ✔    1199.99    Hot  Wheels 10'lu Araba  - Karışık
 2011-07-22 13:08  ✔     699.99    Hot  Wheels 5'li Araba Seti  - Jkg13 Metro Sketch
 2026-12-03 09:08  ✘    2999.00    Hot Wheels Super Star Speeders Mavi Çöl Pisti Oyun Seti JMR29
+2026-12-03 09:08  ✘    1799.00    1:64 Hot Wheels Silver Serisi Zamac Die Cast Araba 6’lı Paket JPP84
 2026-12-03 09:08  ✘    1499.99    Mattel Brick Shop Hot Wheels Maserati Araba Yapım Seti 259 Parça JKR21
 2026-12-01 14:33  ✘     459.99    Crafy Hot Wheels Çantalı Oyun Hamuru Seti 50 g 20 Parça
 2026-10-15 08:38  ✘    1299.99    Mattel Brick Shop Hot Wheels '20 Corvette JKR19
@@ -430,7 +431,6 @@
 2022-02-15 15:18  ✘     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jbm62 Downtown Candy Shop
 2022-02-15 15:17  ✘     699.99    Hot Wheels Pist Dünyası Seti HDN95
 2022-02-15 15:17  ✘    1049.00    Hot Wheels City Tekerlek Kulesi HDP02
-2022-02-15 15:17  ✘    2499.99    Hot Wheels Ejderhayla Mücadele Pisti HDP03
 2022-02-15 15:17  ✘    1999.99    Hot Wheels Çift Çemberde Depar Pist Seti GFH85
 2022-02-15 15:17  ✘     569.99    Hot Wheels Track Builder Temel Pist Seti GVG13
 2022-02-15 15:17  ✘    1699.99    Hot Wheels Monster Trucks Rhino Taşıyıcı Kamyon HFB13
