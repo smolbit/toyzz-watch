@@ -53,7 +53,7 @@
 2025-12-31 10:13  ✔     489.99    Hot Wheels Let s Race Activate Tekli Arabalar JJX15  - Jjx23 Baja Jump Truck
 2025-09-26 13:23  ✔    5999.00    Hot Wheels F1 Hero Yarış Pisti JDY16
 2025-09-26 13:23  ✔    2299.99    Hot Wheels F1 Temel Yarış Pisti JDY15
-2025-09-24 09:18  ✔    4499.99    Hot Wheels City Mega Garaj Oyun Seti JBM74
+2025-09-24 09:18  ✘    4499.99    Hot Wheels City Mega Garaj Oyun Seti JBM74
 2025-09-24 09:18  ✔     749.99    1:64 Hot Wheels Legends Silver Serisi 6’lı Paket JBY78
 2025-09-01 11:28  ✔     349.99    Hot Wheels Boyama Seti HW-0200
 2025-08-29 14:18  ✔    2499.99    Hot Wheels Monster Trucks Köpek Balığı ve Dinozor Korkunç Ejderhaya Karşı Oyun Seti JFR06 
@@ -95,8 +95,6 @@
 2023-05-10 10:18  ✔     109.99    Hot Wheels Skate Parmak Kaykay ve Ayakkabı Paketleri HGT46 - Hng33 Lined Luminesence
 2023-04-24 10:43  ✔     179.99    Hot Wheels Fast & Furious Temalı Arabalar HNR88 - Jby41 Datsun 240z Custom
 2023-03-14 14:38  ✔    1999.99    Hot Wheels Çember Pistli İftaiye İstasyonu HKX41
-2023-02-06 09:08  ✔     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
-2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn64 Oscar Mayer - All Fried Up
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn54 Duck Roll - Piran-Ahhhh
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jcc65 Town Hauler - Dodge Ram Van
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jcc78 Piran-Ahhhh - Haul Y'All
@@ -404,6 +402,7 @@
 2023-03-14 14:38  ✘     699.99    Hot Wheels Build N Slam Kutu Oyunu HLX91
 2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Race Ace-Smash Race Challenge
 2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - 5alarm-Fire Crash Challenge
+2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
 2023-01-20 14:28  ✘    1799.99    Hot Wheels City T-Rex Loop Ve Akrobasi Oyun Seti, 1 Oyuncak Arabalı Parkur Seti HKX42
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hissy Fit-Ratical Racer
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Buzz Lightyear-Zurg
