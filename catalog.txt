@@ -1,4 +1,6 @@
 # tarih  stok  fiyat  *=filtreye uyuyor  isim
+2026-10-15 08:38  ✔    1299.99    Mattel Brick Shop Hot Wheels '20 Corvette JKR19
+2026-10-15 08:38  ✔    1499.99    Mattel Brick Shop Hot Wheels Lamborghini Huracan Sterrato JHG75
 2026-10-07 09:08  ✔     175.99    Hot Wheels Boyama ve Aktivite Seti 
 2026-09-28 13:43  ✔     119.99    Hot Wheels Koleksiyon Kartı 6’lı Paket 
 2026-09-28 13:43  ✔     924.99    Hot Wheels Yol Macerası Mega Başlangıç Paketi 
