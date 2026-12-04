@@ -108,6 +108,7 @@
 2023-01-20 14:28  ✔     499.99    MEGA Hot Wheels Smash N Crash Tiger Shark Çarpışma Pisti HKF88
 2023-01-20 14:28  ✔    1999.99    Hot Wheels Monster Trucks Karanlıkta Parlayan Araçlar Paketi HCB57
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Htn78 Bat Loop Attack
+2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Jhl93 Croc Pizza Attack
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Ice Cream Swirl
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jhl74 Downtown Police Tower
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jhl75 Downtown Tire Shop
@@ -190,6 +191,7 @@
 2026-07-29 14:08  ✘    1299.99    Hot Wheels Desenli Çelik Matara 600 Ml 3821
 2026-07-17 11:03  ✘     399.99    Hot Wheels Beslenme Kabı 3879
 2026-07-17 08:53  ✘     599.99    Hot Wheels Kalem Kutusu 3532
+2026-07-17 08:53  ✘     899.99    Hot Wheels Beslenme Çantası 3531
 2026-07-10 09:13  ✘     170.00    Hot Wheels Dev Çıkartmalı Boyama Kitabı
 2026-07-09 11:13  ✘     150.00    Hot Wheels Bol Bol Boya Bol Bol Yapıştır Boyama Kitabı
 2026-07-06 13:48  ✘     549.99    Hot Wheels Monster Trucks Atak Arabalar Jmk92 - Jmk93 Bigfoot
