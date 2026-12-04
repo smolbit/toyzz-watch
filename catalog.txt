@@ -27,7 +27,6 @@
 2026-06-25 14:43  ✔    1079.99    1:64 Hot Wheels Silver Series Japon Temalı 6’lı Araba Seti JLB23
 2026-05-13 12:33  ✔    1399.00    Hot Wheels Silver Serisi Batman Temalı Die Cast Arabalar 5’li Paket
 2026-05-13 12:33  ✔    1299.99    Hot Wheels Neon Yarışçılar Çift Çemberde Hız Pist Seti JMG49
-2026-04-13 13:48  ✔    2999.99    Hot Wheels x Barbie Uzaktan Kumandalı Üstü Açık Araba JBH05
 2026-04-13 13:48  ✔     999.99    1:64 Hot Wheels Silver Serisi Zamac Temalı 6’lı Araba Seti JLB26
 2026-04-13 13:48  ✔     599.99    1:43 Hot Wheels Diecast Çek ve Bırak Araba HPR70 - Hwh35 Dimachinni Veloce
 2026-04-13 13:48  ✔     599.99    1:43 Hot Wheels Diecast Çek ve Bırak Araba HPR70 - Hwh44 Batmobile
@@ -109,7 +108,6 @@
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jlv77 The 909-Pure Muscle
 2023-01-20 14:28  ✔     499.99    MEGA Hot Wheels Smash N Crash Tiger Shark Çarpışma Pisti HKF88
 2023-01-20 14:28  ✔    1999.99    Hot Wheels Monster Trucks Karanlıkta Parlayan Araçlar Paketi HCB57
-2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Scorpion Flex Attack
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Htn78 Bat Loop Attack
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Ice Cream Swirl
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jhl74 Downtown Police Tower
@@ -203,6 +201,7 @@
 2026-07-06 13:48  ✘     549.99    Hot Wheels Monster Trucks Atak Arabalar Jmk92 - Jml00 Wreckin' Wolf
 2026-07-06 13:48  ✘     549.99    Hot Wheels Monster Trucks Atak Arabalar Jmk92 - Jml01 Gunkster
 2026-04-24 09:13  ✘    1769.99    Hot Wheels Bingit İlk Motorum
+2026-04-13 13:48  ✘    2999.99    Hot Wheels x Barbie Uzaktan Kumandalı Üstü Açık Araba JBH05
 2026-04-13 13:48  ✘    1599.99    1:24 Hot Wheels Monster Trucks Tiger Shark Uzaktan Kumandalı Araba HNV03 
 2026-04-13 13:48  ✘     599.99    1:43 Hot Wheels Diecast Çek ve Bırak Araba HPR70 - Hpr89 Porsche 911 Gt3
 2026-04-13 13:48  ✘     599.99    1:43 Hot Wheels Diecast Çek ve Bırak Araba HPR70 - Hwh34 Porsche 914 Safari
@@ -421,6 +420,7 @@
 2023-01-20 14:28  ✘     699.99     Hot Wheels Track Builder Arabalı Düz Pist BHT77
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Octopus Invasion Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Wreck & Ride Gorilla Attack
+2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Scorpion Flex Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Gator Loop Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Jbm63 Snake Spiral Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Jhl92 Gorilla Slam Attack
