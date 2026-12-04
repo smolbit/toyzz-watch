@@ -75,7 +75,6 @@
 2025-01-31 09:38  ✔     249.99    Hot Wheels Monster Trucks Bigfoot Trophy Şampiyonları Tekli Arabalar JDV96 - Jmv65 Wreckin' Wolf
 2025-01-31 09:38  ✔     249.99    Hot Wheels Monster Trucks Bigfoot Trophy Şampiyonları Tekli Arabalar JDV96 - Jmv71 Rodger Dodger
 2025-01-31 09:38  ✔     249.99    Hot Wheels Monster Trucks Bigfoot Trophy Şampiyonları Tekli Arabalar JDV96 - Jmv69 Crocovile
-2025-01-31 09:38  ✘    2199.00    Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun Seti JBM73
 2025-01-02 11:38  ✔     149.99    Hot Wheels Ultra Hots Tekli Arabalar HDG52 - Jby67 69 Copo Corvette
 2024-12-05 08:18  ✔    1499.00    Hot Wheels Bluetooth Kulak Üstü Çocuk Kulaklığı 
 2024-12-05 08:18  ✔     699.00    Hot Wheels Kulak Üstü Çocuk Kulaklığı 
@@ -95,6 +94,7 @@
 2023-08-18 14:23  ✔     279.99    Hot Wheels RacerVerse Tekli Arabalar HKB86 - Hrt35 Velociraptor Blue
 2023-05-10 10:18  ✔     109.99    Hot Wheels Skate Parmak Kaykay ve Ayakkabı Paketleri HGT46 - Hng33 Lined Luminesence
 2023-04-24 10:43  ✔     179.99    Hot Wheels Fast & Furious Temalı Arabalar HNR88 - Jby41 Datsun 240z Custom
+2023-03-14 14:38  ✔    1999.99    Hot Wheels Çember Pistli İftaiye İstasyonu HKX41
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn64 Oscar Mayer - All Fried Up
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn54 Duck Roll - Piran-Ahhhh
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jcc65 Town Hauler - Dodge Ram Van
@@ -312,6 +312,7 @@
 2025-01-31 09:38  ✘     249.99    Hot Wheels Monster Trucks Bigfoot Trophy Şampiyonları Tekli Arabalar JDV96 - Jdw03 Rhinomite
 2025-01-31 09:38  ✘     249.99    Hot Wheels Monster Trucks Bigfoot Trophy Şampiyonları Tekli Arabalar JDV96 - Jdw06 Motosaurus
 2025-01-31 09:38  ✘    2999.99    Hot Wheels Racerverse Barbie Oyun Seti JDD65
+2025-01-31 09:38  ✘    2199.00    Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun Seti JBM73
 2025-01-31 09:38  ✘    1499.99    1:64 Hot Wheels Japon Temalı 6’lı Araba Seti JBY77 
 2025-01-02 11:38  ✘    2199.99    Hot Wheels Stunt Tracks Rapid Launch Loop Oyun Seti JBX65
 2024-12-03 14:28  ✘     449.99    Desenli Çocuk Şemsiyesi  - Kuromi Pembe
