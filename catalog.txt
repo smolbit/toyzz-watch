@@ -142,6 +142,14 @@
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy48 Soupreme Slammer
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy63 Hw 5 Alarm
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy38 Sneakerhead
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj82 Nissan Frontier
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy44 Battitude
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj93 Bone Shaker
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy72 Jeep
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy67 Silver Back Attack
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy36 1983 Chevy Silverado
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy55 Mega-Wrex
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj96 Rhinomite
 2019-04-16 14:15  ✔     899.99    Hot Wheels Şampiyonluk Parkuru Yarış Pisti GBF81 - Corkscrew Jump Champion Jfh36
 2019-03-14 16:56  ✔     179.99    Hot Wheels Film Arabaları Özel Seri GDG83 - Jkx25 Spider-Man Cool-One
 2019-01-17 15:46  ✔     179.99    Hot Wheels Arabalar Özel Seri GDG44 - Jcb64 Toon'D 83 Chevy Silverado
@@ -375,10 +383,6 @@
 2023-11-28 11:13  ✘    2369.00    Hot Wheels Monster Trucks Mega Wrex Uzaktan Kumandalı Araba
 2023-11-28 11:13  ✘    1799.00    Hot Wheels Flip Racer Uzaktan Kumandalı Araba
 2023-10-31 14:08  ✘    1499.99    Hot Wheels Neon Yarışlar Çifte Çemberde Yarış Seti HPC05
-2023-09-20 14:48  ✘    3699.99    Hot Wheels Monster Trucks Arena'da Şampiyonluk Mücadelesi Oyun Seti HPN71
-2023-09-20 14:48  ✘     849.99    Hot Wheels Ultra Hots Çılgın Çember Yarışı Seti HPX93
-2023-08-18 14:23  ✘    2099.99    Hot Wheels Monster Trucks Arena Mücadelesi Pist Seti HPN73
-2023-08-18 14:23  ✘    4499.99    Hot Wheels RacerVerse Marvel 2 Araçlı Pist Seti HPL34
 2023-08-18 14:23  ✘     169.99    Hot Wheels Disney 100 Temalı Arabalar HMV75 - Super Gnat
 2023-08-18 14:23  ✘     169.99    Hot Wheels Disney 100 Temalı Arabalar HMV75 - Morris Mini
 2023-07-31 08:28  ✘     689.99    MEGA Hot Wheels Smash N Crash Demo Derby Extreme Çarpışma Seti HNG53
@@ -475,6 +479,9 @@
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr16 2020 Honda S2000 20th Anniversary
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Bone Shaker
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Mega Wrex
+2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
+2021-01-18 11:08  ✘    7999.99    Hot Wheels Robotik T-Rex Ultimate Garaj GJL14
+2020-12-07 14:53  ✘     179.99    24 + 35 + 54 + 70 Parça Puzzle : Hot Wheels
 2020-08-04 09:38  ✘    1799.99    Hot Wheels Maceraya Başlangıç Garajı 4 Katlı GNL70
 2020-03-25 14:58  ✘      42.99    Hot Wheels Yazı Tahtası 
 2020-01-09 14:28  ✘    2599.99    Hot Wheels Dönen Tekerlek Macerası Yarış Seti GJM77
@@ -508,13 +515,6 @@
 2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jcf01 Podium Crasher
 2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy30 Helichopper
 2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy43 Great Bite
-2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy44 Battitude
-2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj93 Bone Shaker
-2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy72 Jeep
-2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy67 Silver Back Attack
-2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy36 1983 Chevy Silverado
-2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy55 Mega-Wrex
-2019-06-11 16:54  ✘     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj96 Rhinomite
 2019-04-16 14:15  ✘     899.99    Hot Wheels Şampiyonluk Parkuru Yarış Pisti GBF81 - Dragstrıp Champion
 2019-04-16 14:15  ✘     899.99    Hot Wheels Şampiyonluk Parkuru Yarış Pisti GBF81 - Hill Climb Champion
 2019-04-16 14:15  ✘     899.99    Hot Wheels Şampiyonluk Parkuru Yarış Pisti GBF81 - Rapid Raceway Champion
