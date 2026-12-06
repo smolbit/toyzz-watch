@@ -125,7 +125,6 @@
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl22 Meyers Manx
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl21 Datsun 510 Wagon
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw29 1967 Jeepster Commando
-2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr16 2020 Honda S2000 20th Anniversary
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr08 2003 Ford Focus Rs
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr20 Subaru Crosstrek
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr18 Porsche 935
@@ -143,6 +142,7 @@
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy63 Hw 5 Alarm
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy38 Sneakerhead
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj82 Nissan Frontier
+2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy44 Battitude
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj93 Bone Shaker
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy72 Jeep
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy67 Silver Back Attack
@@ -478,6 +478,7 @@
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw34 2021 Toyota Gr Supra
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw32 Datsun King Cab Baja
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw20 2015 Toyota Alphard
+2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr16 2020 Honda S2000 20th Anniversary
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Bone Shaker
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Mega Wrex
 2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
