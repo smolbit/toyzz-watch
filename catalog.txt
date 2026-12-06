@@ -57,7 +57,6 @@
 2025-12-31 10:13  ✔     489.99    Hot Wheels Let s Race Activate Tekli Arabalar JJX15  - Jjx23 Baja Jump Truck
 2025-09-26 13:23  ✔    5999.00    Hot Wheels F1 Hero Yarış Pisti JDY16
 2025-09-26 13:23  ✔    2299.99    Hot Wheels F1 Temel Yarış Pisti JDY15
-2025-09-26 13:23  ✔     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jkd81 Mclaren Formula 1 Team (#81)
 2025-09-24 09:18  ✔     749.99    1:64 Hot Wheels Legends Silver Serisi 6’lı Paket JBY78
 2025-08-29 14:18  ✔    2499.99    Hot Wheels Monster Trucks Köpek Balığı ve Dinozor Korkunç Ejderhaya Karşı Oyun Seti JFR06 
 2025-08-29 14:18  ✔    2799.99    Hot Wheels Ultimate Çift Ejderha Taşıyıcı Dev Tır JBM72
@@ -239,7 +238,6 @@
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - 1992 Ford Mustang Foxbody Jkl05
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Lamborghini Sian Fkp 37 Jkl07
 2026-01-26 10:03  ✘     399.99  * 1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - 1991 Mercedes-Benz 500 E Jkl08
-2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Mod Rod Jkl11
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Count Muscula Jkl14
 2026-01-19 12:08  ✘    3399.99    Hot Wheels Elite Serisi '15 Audi R8 LMS Yapım Seti 820 Parça JFT18
 2026-01-19 12:08  ✘    1499.99    Hot Wheels Speed Serisi Custom '90 Honda Civic EF Araba Yapım Seti 248 Parça JHF62
@@ -265,6 +263,7 @@
 2025-09-26 13:23  ✘     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jkd78 Moneygram Haas F1 Team (#31)
 2025-09-26 13:23  ✘     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jkd79 Visa Cash App Racing Bulls Formula One Team (#30)
 2025-09-26 13:23  ✘     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jkd80 Mercedes-Amg Petronas Formula One Team (#63)
+2025-09-26 13:23  ✘     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jkd81 Mclaren Formula 1 Team (#81)
 2025-09-26 13:23  ✘     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jkd88 Mclaren Formula 1 Team (#4)
 2025-09-24 09:18  ✘    4499.99    Hot Wheels City Mega Garaj Oyun Seti JBM74
 2025-09-01 13:58  ✘     299.99    Hot Wheels Kırtasiye Seti HW-2986
