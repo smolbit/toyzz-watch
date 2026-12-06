@@ -143,7 +143,6 @@
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj82 Nissan Frontier
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy44 Battitude
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jkj93 Bone Shaker
-2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy72 Jeep
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy67 Silver Back Attack
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy36 1983 Chevy Silverado
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy55 Mega-Wrex
@@ -238,6 +237,7 @@
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - 1992 Ford Mustang Foxbody Jkl05
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Lamborghini Sian Fkp 37 Jkl07
 2026-01-26 10:03  ✘     399.99  * 1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - 1991 Mercedes-Benz 500 E Jkl08
+2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Mod Rod Jkl11
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Count Muscula Jkl14
 2026-01-19 12:08  ✘    3399.99    Hot Wheels Elite Serisi '15 Audi R8 LMS Yapım Seti 820 Parça JFT18
 2026-01-19 12:08  ✘    1499.99    Hot Wheels Speed Serisi Custom '90 Honda Civic EF Araba Yapım Seti 248 Parça JHF62
