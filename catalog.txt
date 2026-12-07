@@ -52,7 +52,7 @@
 2025-12-31 10:18  ✔    1299.99    2in1 Hot Wheels Dönüşebilen Garaj Oyun Seti JHL94
 2025-12-31 10:18  ✔     849.99    Hot Wheels Silver Serisi Legends 6 lı Paket JLB24
 2025-12-31 10:18  ✔    1799.00    Hot Wheels Silver Serisi Euro Style 6’lı Paket JLB25 
-2025-12-31 10:13  ✔    1599.99    Hot Wheels Monster Trucks Timsahı Devir Oyun Seti JJN45
+2025-12-31 10:13  ✔    1299.99    Hot Wheels Monster Trucks Timsahı Devir Oyun Seti JJN45
 2025-12-31 10:13  ✔    1299.99    Hot Wheels Monster Trucks Snake Bite Güç Darbesi Oyun Seti JJN44 
 2025-12-31 10:13  ✔     489.99    Hot Wheels Let s Race Activate Tekli Arabalar JJX15  - Jjx23 Baja Jump Truck
 2025-09-26 13:23  ✔    2299.99    Hot Wheels F1 Temel Yarış Pisti JDY15
@@ -409,9 +409,9 @@
 2023-03-14 14:38  ✘     999.99    Hot Wheels Monster Trucks Arenada Yarı Final Setleri HNB92 - Tiger Shark
 2023-03-14 14:38  ✘    2199.99    Hot Wheels Monster Trucks 1:24 Mega Wrex'in Çarpışma Kafesi HNC29
 2023-03-14 14:38  ✘     699.99    Hot Wheels Build N Slam Kutu Oyunu HLX91
-2023-02-06 09:08  ✘     859.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Race Ace-Smash Race Challenge
-2023-02-06 09:08  ✘     859.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - 5alarm-Fire Crash Challenge
-2023-02-06 09:08  ✘     859.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
+2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Race Ace-Smash Race Challenge
+2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - 5alarm-Fire Crash Challenge
+2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
 2023-01-20 14:28  ✘    1799.99    Hot Wheels City T-Rex Loop Ve Akrobasi Oyun Seti, 1 Oyuncak Arabalı Parkur Seti HKX42
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hissy Fit-Ratical Racer
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Buzz Lightyear-Zurg
@@ -439,7 +439,7 @@
 2022-02-15 15:18  ✘     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Tune Up Shop
 2022-02-15 15:18  ✘     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Jbm62 Downtown Candy Shop
 2022-02-15 15:17  ✘     699.99    Hot Wheels Pist Dünyası Seti HDN95
-2022-02-15 15:17  ✘    1499.00    Hot Wheels City Tekerlek Kulesi HDP02
+2022-02-15 15:17  ✘    1049.00    Hot Wheels City Tekerlek Kulesi HDP02
 2022-02-15 15:17  ✘    2499.99    Hot Wheels Ejderhayla Mücadele Pisti HDP03
 2022-02-15 15:17  ✘    2799.99    Hot Wheels Çift Çemberde Depar Pist Seti GFH85
 2022-02-15 15:17  ✘     569.99    Hot Wheels Track Builder Temel Pist Seti GVG13
