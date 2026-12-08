@@ -48,6 +48,7 @@
 2026-01-23 08:38  ✔     199.99    Hot Wheels Şişme Kolluk 46091-B
 2026-01-23 08:33  ✔     199.99    Hot Wheels Şişme Can Simidi 50 cm
 2025-12-31 10:18  ✔     849.99    Hot Wheels Stunt Trucks Akrobatik Yarış Pisti Oyun Seti JHK76 - Slam Jump Challenge Jhk78
+2025-12-31 10:18  ✔    1299.99    2in1 Hot Wheels Dönüşebilen Garaj Oyun Seti JHL94
 2025-12-31 10:18  ✔     849.99    Hot Wheels Silver Serisi Legends 6 lı Paket JLB24
 2025-12-31 10:18  ✔    1079.40    Hot Wheels Silver Serisi Euro Style 6’lı Paket JLB25 
 2025-12-31 10:13  ✔    1299.99    Hot Wheels Monster Trucks Timsahı Devir Oyun Seti JJN45
@@ -94,6 +95,7 @@
 2023-05-10 10:18  ✔     109.99    Hot Wheels Skate Parmak Kaykay ve Ayakkabı Paketleri HGT46 - Hng33 Lined Luminesence
 2023-04-24 10:43  ✔     179.99    Hot Wheels Fast & Furious Temalı Arabalar HNR88 - Jby41 Datsun 240z Custom
 2023-03-14 14:38  ✔    1999.99    Hot Wheels Çember Pistli İftaiye İstasyonu HKX41
+2023-02-06 09:08  ✔     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn64 Oscar Mayer - All Fried Up
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn54 Duck Roll - Piran-Ahhhh
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jcc65 Town Hauler - Dodge Ram Van
@@ -106,6 +108,7 @@
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jlv77 The 909-Pure Muscle
 2023-01-20 14:28  ✔     499.99    MEGA Hot Wheels Smash N Crash Tiger Shark Çarpışma Pisti HKF88
 2023-01-20 14:28  ✔    1999.99    Hot Wheels Monster Trucks Karanlıkta Parlayan Araçlar Paketi HCB57
+2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Scorpion Flex Attack
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Htn78 Bat Loop Attack
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Jhl93 Croc Pizza Attack
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Ice Cream Swirl
@@ -124,7 +127,6 @@
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr20 Subaru Crosstrek
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr18 Porsche 935
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr07 2013 Cadillac Cts-V Wagon
-2021-01-18 11:08  ✔     599.99    Hot Wheels Köpek Balığı Taşıyıcı GVG36
 2020-05-14 12:48  ✔     449.99  * Hot Wheels Car Culture Arabalar FPY86 - Hrv77 Lancia Stratos Zero
 2020-03-19 13:43  ✔     199.99    Hot Wheels Can Simidi 50 cm
 2020-03-17 12:23  ✔     199.99    Hot Wheels Şişme Kolluk
@@ -242,7 +244,6 @@
 2026-01-15 14:08  ✘     129.99    Cool Things Hot Wheels GT K-Cars Sürpriz Anahtarlık Paketi 
 2026-01-05 14:28  ✘    1799.99    Hot Wheels City Süper İtfaiye İstasyonu Oyun Seti JHL95
 2025-12-31 10:18  ✘     849.99    Hot Wheels Stunt Trucks Akrobatik Yarış Pisti Oyun Seti JHK76 - Loop Flag Finish Jhk77
-2025-12-31 10:18  ✘    1299.99    2in1 Hot Wheels Dönüşebilen Garaj Oyun Seti JHL94
 2025-12-31 10:13  ✘     489.99    Hot Wheels Let s Race Activate Tekli Arabalar JJX15  - Jjx20 Gt-Scorcher
 2025-12-31 10:13  ✘     489.99    Hot Wheels Let s Race Activate Tekli Arabalar JJX15  - Jjx17 Street Shrieker
 2025-12-31 10:13  ✘     489.99    Hot Wheels Let s Race Activate Tekli Arabalar JJX15  - Jjx21 Shark Bite Requin Mordeur
@@ -410,7 +411,6 @@
 2023-03-14 14:38  ✘     699.99    Hot Wheels Build N Slam Kutu Oyunu HLX91
 2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Race Ace-Smash Race Challenge
 2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - 5alarm-Fire Crash Challenge
-2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
 2023-01-20 14:28  ✘    1799.99    Hot Wheels City T-Rex Loop Ve Akrobasi Oyun Seti, 1 Oyuncak Arabalı Parkur Seti HKX42
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hissy Fit-Ratical Racer
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Buzz Lightyear-Zurg
@@ -427,7 +427,6 @@
 2023-01-20 14:28  ✘     699.99     Hot Wheels Track Builder Arabalı Düz Pist BHT77
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Octopus Invasion Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Wreck & Ride Gorilla Attack
-2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Scorpion Flex Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Gator Loop Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Jbm63 Snake Spiral Attack
 2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Jhl92 Gorilla Slam Attack
@@ -482,6 +481,7 @@
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Mega Wrex
 2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
 2021-01-18 11:08  ✘    1899.99    Hot Wheels Sürat Pistli Tır GVG37
+2021-01-18 11:08  ✘     599.99    Hot Wheels Köpek Balığı Taşıyıcı GVG36
 2021-01-18 11:08  ✘    7999.99    Hot Wheels Robotik T-Rex Ultimate Garaj GJL14
 2020-12-07 14:53  ✘     179.99    24 + 35 + 54 + 70 Parça Puzzle : Hot Wheels
 2020-08-04 09:38  ✘    1799.99    Hot Wheels Maceraya Başlangıç Garajı 4 Katlı GNL70
