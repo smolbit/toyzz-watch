@@ -108,7 +108,7 @@
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jlv77 The 909-Pure Muscle
 2023-01-20 14:28  ✔     499.99    MEGA Hot Wheels Smash N Crash Tiger Shark Çarpışma Pisti HKF88
 2023-01-20 14:28  ✔    1999.99    Hot Wheels Monster Trucks Karanlıkta Parlayan Araçlar Paketi HCB57
-2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Scorpion Flex Attack
+2022-03-06 22:42  ✘     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Scorpion Flex Attack
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Htn78 Bat Loop Attack
 2022-03-06 22:42  ✔     719.99    Hot Wheels City Düşmanlarla Mücadele Serisi HDR29 - Jhl93 Croc Pizza Attack
 2022-02-15 15:18  ✔     849.99    Hot Wheels Şehir Hayatı Serisi HDR24 - Downtown Ice Cream Swirl
@@ -239,7 +239,6 @@
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Mod Rod Jkl11
 2026-01-26 10:03  ✘     399.99    1:43 Hot Wheels XL Diecast Araba Tekli Paket JKL02 - Count Muscula Jkl14
 2026-01-19 12:08  ✘    3399.99    Hot Wheels Elite Serisi '15 Audi R8 LMS Yapım Seti 820 Parça JFT18
-2026-01-19 12:08  ✘    1499.99    Hot Wheels Speed Serisi Custom '90 Honda Civic EF Araba Yapım Seti 248 Parça JHF62
 2026-01-19 12:08  ✘    1499.99    Hot Wheels Speed Serisi ‘07 Honda S2000 Araba Yapım Seti 257 Parça JFR88
 2026-01-15 14:08  ✘     129.99    Cool Things Hot Wheels GT K-Cars Sürpriz Anahtarlık Paketi 
 2026-01-05 14:28  ✘    1799.99    Hot Wheels City Süper İtfaiye İstasyonu Oyun Seti JHL95
