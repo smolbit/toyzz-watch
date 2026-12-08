@@ -1,6 +1,7 @@
 name: Toyzz Hot Wheels Watch
 
-# Her calisma: 1 kez tarar -> 30 dk bekler -> bir sonrakini baslatir (zincir).
+# Her calisma ~5ss45dk surer, sonra bir sonrakini baslatir (zincir).
+# Tarama sadece son taramadan 11 saat gectiyse yapilir -> pratikte ~12 saatte bir.
 # GitHub'in kendi zamanlayicisi bu repoda tetiklenmedigi icin zincir kullaniliyor;
 # cron sadece zincir koparsa yedek.
 on:
@@ -22,7 +23,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v5
 
@@ -32,22 +33,28 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Tara
+      - name: Tara (12 saatte bir)
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
-
-        run: python toyzz_watch.py || echo "tarama hatasi"
+        run: |
+          now=$(date +%s); last=$(cat last_scan.txt 2>/dev/null || echo 0)
+          if [ $((now - last)) -ge 39600 ]; then
+            python toyzz_watch.py || echo "tarama hatasi"
+            echo $now > last_scan.txt
+          else
+            echo "Son taramadan $(( (now - last) / 60 )) dk gecti, bu tur atlaniyor"
+          fi
 
       - name: Durumu kaydet
         run: |
           git config user.name "toyzz-bot"
           git config user.email "toyzz-bot@users.noreply.github.com"
-          for f in seen.json catalog.txt tg_status.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in seen.json catalog.txt tg_status.txt last_scan.txt; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || (git commit -q -m "durum guncellendi" && git pull -q --rebase && git push -q) || true
 
-      - name: 30 dk bekle
-        run: sleep ${{ github.event_name == 'push' && '20' || '1800' }}
+      - name: Bekle (~5 saat 45 dk)
+        run: sleep ${{ github.event_name == 'push' && '20' || '20700' }}
 
       - name: Sonraki taramayi baslat
         if: success() || failure()
