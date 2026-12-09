@@ -9,14 +9,13 @@
 2026-09-16 14:03  ✔    1299.00    Hot Wheels Monster Trucks Mutant Kaosu Çoklu Paketi JMV37 - Wreckin’ Wolf
 2026-09-16 14:03  ✔    1299.00    Hot Wheels Monster Trucks Mutant Kaosu Çoklu Paketi JMV37 - Bone Shaker
 2026-09-16 14:03  ✔    3999.00    Hot Wheels Akrobasi Pistleri Hiperküre Turbo Çarpışma Pisti JMG48
-2026-08-19 09:58  ✔    1999.00    1:24 Hot Wheels Monster Trucks Barbie Uzaktan Kumandalı Araba JHW58
+2026-08-19 09:58  ✔    1699.00    1:24 Hot Wheels Monster Trucks Barbie Uzaktan Kumandalı Araba JHW58
 2026-08-19 09:58  ✔    2799.00    Hot Wheels City Mega Loop Oto Yıkama Pist Seti JHL97
 2026-08-11 08:18  ✔    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Mclaren Formula 1 Team
 2026-08-11 08:18  ✔    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Mercedes-Amg Petronas Formula One Team
 2026-08-11 08:18  ✔    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Visa Cash App Racing Bulls Formula One Team
 2026-08-11 08:18  ✔    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Moneygram Haas F1 Team
 2026-08-11 08:18  ✔    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Kick Sauber F1 Team
-2026-08-11 08:18  ✔    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Oracle Red Bull Racing
 2026-08-11 08:18  ✔    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Atlassian Williams Racing
 2026-08-06 14:08  ✔    5999.99    1:15 Hot Wheels Monster Trucks Mutant Great Bite R/C Uzaktan Kumandalı Araba JMM76
 2026-07-29 08:48  ✔    4499.99    Hot Wheels Monster Trucks Mutant Kaosu Canavarla Mücadele JMK90
@@ -124,10 +123,12 @@
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr20 Subaru Crosstrek
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr18 Porsche 935
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr07 2013 Cadillac Cts-V Wagon
+2021-01-18 11:08  ✔    1899.99    Hot Wheels Sürat Pistli Tır GVG37
 2020-05-14 12:48  ✔     449.99  * Hot Wheels Car Culture Arabalar FPY86 - Hrv77 Lancia Stratos Zero
 2020-03-19 13:43  ✔     199.99    Hot Wheels Can Simidi 50 cm
 2020-03-17 12:23  ✔     199.99    Hot Wheels Şişme Kolluk
 2019-11-13 18:33  ✔     749.00    Hot Wheels Sesli ve Işıklı Street Creatures Araba 13 cm - Kırmızı T-Rex
+2019-06-11 16:54  ✔     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Jhy97 Rescue Rampager
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Tuk'N Roll
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jcd78 Meyers Manx
 2019-06-11 16:54  ✔     229.99    1:64 Hot Wheels Monster Trucks Araba FYJ44 - Jhy48 Soupreme Slammer
@@ -176,6 +177,7 @@
 2026-08-24 12:23  ✘     380.00    Hot Wheels Parıltılı Tatil Çantam Etkinlik ve Boyama Kitabı
 2026-08-24 11:48  ✘    1750.00    Hot Wheels Kulaktan Kulağa Öyküler
 2026-08-19 09:58  ✘     999.00    1:64 Hot Wheels Legends Honda Civic Type R ve Kousoku Team Transport Araçlar JMN15
+2026-08-11 08:18  ✘    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Oracle Red Bull Racing
 2026-08-11 08:18  ✘    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Bwt Alpine Formula One Team
 2026-08-11 08:18  ✘    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Scuderia Ferrari Hp
 2026-08-11 08:18  ✘    1149.00    1:64 Hot Wheels 2'li Premium Formula 1 Paketi JMM89 - Aston Martin Aramco Formula One Team
@@ -457,7 +459,7 @@
 2021-08-06 15:33  ✘    1999.99    Hot Wheels Zehirli Goril Saldırısı Oyun Seti GTT94
 2021-07-16 12:23  ✘    4099.99    Hot Wheels Mega Garaj Oyun Seti GTT95
 2021-07-16 12:23  ✘     999.99    Hot Wheels Kıvrılan Yarış Pisti GYX11
-2021-05-24 14:38  ✘      29.99    Hot Wheels Yara Bandı 10’lu
+2021-05-24 14:38  ✘      69.99    Hot Wheels Yara Bandı 10’lu
 2021-03-09 08:28  ✘    1999.00    Hot Wheels Dikey Uçuş Heyecanı Pist Seti GRW39
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Dodge Van
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl16 Alfa Romeo Gtv6 3.0
@@ -479,7 +481,6 @@
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Bone Shaker
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Mega Wrex
 2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
-2021-01-18 11:08  ✘    1899.99    Hot Wheels Sürat Pistli Tır GVG37
 2021-01-18 11:08  ✘     599.99    Hot Wheels Köpek Balığı Taşıyıcı GVG36
 2021-01-18 11:08  ✘    7999.99    Hot Wheels Robotik T-Rex Ultimate Garaj GJL14
 2020-12-07 14:53  ✘     179.99    24 + 35 + 54 + 70 Parça Puzzle : Hot Wheels
@@ -509,7 +510,6 @@
 2019-06-11 16:54  ✘     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Godzilla Hkm50
 2019-06-11 16:54  ✘     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Htm90 Will Trash It All
 2019-06-11 16:54  ✘     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Htm78 West Coast Crusher
-2019-06-11 16:54  ✘     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Jhy97 Rescue Rampager
 2019-06-11 16:54  ✘     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Jjb05 Haulin 64
 2019-06-11 16:54  ✘     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Jjb08 Great Bite
 2019-06-11 16:54  ✘     849.99    1:24 Hot Wheels Monster Trucks Arabalar - Jmt10 Bigfoot 4x4x4
