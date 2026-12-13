@@ -1,6 +1,5 @@
 # tarih  stok  fiyat  *=filtreye uyuyor  isim
 2026-12-01 14:33  ✔     459.99    Crafy Hot Wheels Çantalı Oyun Hamuru Seti 50 g 20 Parça
-2026-10-15 08:38  ✔    1299.99    Mattel Brick Shop Hot Wheels '20 Corvette JKR19
 2026-10-15 08:38  ✔    1499.99    Mattel Brick Shop Hot Wheels Lamborghini Huracan Sterrato JHG75
 2026-10-07 09:08  ✔     219.99    Hot Wheels Boyama ve Aktivite Seti 
 2026-09-28 13:43  ✔     119.99    Hot Wheels Koleksiyon Kartı 6’lı Paket 
@@ -50,6 +49,7 @@
 2025-12-31 10:13  ✔    1299.99    Hot Wheels Monster Trucks Snake Bite Güç Darbesi Oyun Seti JJN44 
 2025-12-31 10:13  ✔     489.99    Hot Wheels Let s Race Activate Tekli Arabalar JJX15  - Jjx23 Baja Jump Truck
 2025-10-07 13:38  ✔    1499.99    Hot Wheels Speed Serisi Cadillac Project GTP Hypercar Araba Yapım Seti 236 Parça JFR89
+2025-10-07 13:38  ✔    7999.99    Hot Wheels Premium Serisi Mercedes-Benz 300 SL Araba  Yapım Seti 1600 Parça HWW25
 2025-09-26 13:23  ✔    2299.99    Hot Wheels F1 Temel Yarış Pisti JDY15
 2025-08-29 14:18  ✔    2499.99    Hot Wheels Monster Trucks Köpek Balığı ve Dinozor Korkunç Ejderhaya Karşı Oyun Seti JFR06 
 2025-07-30 13:33  ✔     799.99    HW Track Creator Araba ve Pist Başlangıç Paketi JDW43
@@ -111,7 +111,7 @@
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jhw29 1967 Jeepster Commando
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr20 Subaru Crosstrek
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr07 2013 Cadillac Cts-V Wagon
-2021-01-18 11:08  ✔     599.99    Hot Wheels Köpek Balığı Taşıyıcı GVG36
+2021-02-19 09:38  ✔     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
 2020-05-14 12:48  ✔     449.99  * Hot Wheels Car Culture Arabalar FPY86 - Hrv77 Lancia Stratos Zero
 2020-03-19 13:43  ✔     199.99    Hot Wheels Can Simidi 50 cm
 2020-03-17 12:23  ✔     199.99    Hot Wheels Şişme Kolluk
@@ -151,6 +151,7 @@
 2026-12-03 09:08  ✘    2999.00    Hot Wheels Super Star Speeders Mavi Çöl Pisti Oyun Seti JMR29
 2026-12-03 09:08  ✘    1799.00    1:64 Hot Wheels Silver Serisi Zamac Die Cast Araba 6’lı Paket JPP84
 2026-12-03 09:08  ✘    1499.99    Mattel Brick Shop Hot Wheels Maserati Araba Yapım Seti 259 Parça JKR21
+2026-10-15 08:38  ✘    1299.99    Mattel Brick Shop Hot Wheels '20 Corvette JKR19
 2026-10-07 09:08  ✘    1329.99    Hot Wheels Monster Trucks Bone Shaker Monster Aktivite Seti 
 2026-08-25 13:53  ✘     449.50    Hot Wheels Aqua Magic Fırçalı Boyama Kitabı
 2026-08-25 13:53  ✘     699.50    Hot Wheels Çıkartma Kitabı
@@ -241,7 +242,6 @@
 2025-10-07 13:38  ✘    3399.99    Hot Wheels Elite Serisi '90 Acura NSX Araba Yapım Seti 876 Parça JFT17
 2025-10-07 13:38  ✘    1499.99    Hot Wheels Speed Serisi Custom'68 Camaro Araba Yapım Seti 289 Parça JFT16
 2025-10-07 13:38  ✘    1499.99    Hot Wheels Speed Serisi Maserati MC20 Araba Yapım Seti 250 Parça JFR90
-2025-10-07 13:38  ✘    7999.99    Hot Wheels Premium Serisi Mercedes-Benz 300 SL Araba  Yapım Seti 1600 Parça HWW25
 2025-09-26 13:23  ✘    5999.00    Hot Wheels F1 Hero Yarış Pisti JDY16
 2025-09-26 13:23  ✘     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jbm14 Visa Cash App Rb Formula One Team (#22)
 2025-09-26 13:23  ✘     399.99  * Hot Wheels Premium Formula 1 Yarış Arabası Tekli Paket HRV11 - Jbm24 Visa Cash App Rb Formula One Team (#30)
@@ -476,8 +476,8 @@
 2021-02-26 11:28  ✘     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jrr18 Porsche 935
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Bone Shaker
 2021-02-19 09:38  ✘     749.99    Mega Construx Hot Wheels Monster Trucks Serisi GVM14 - Mega Wrex
-2021-02-19 09:38  ✘     274.99    Mega Construx Hot Wheels Blok Araçlar Serisi GVM28 - Rodger Dodger
 2021-01-18 11:08  ✘    1899.99    Hot Wheels Sürat Pistli Tır GVG37
+2021-01-18 11:08  ✘     599.99    Hot Wheels Köpek Balığı Taşıyıcı GVG36
 2021-01-18 11:08  ✘    7999.99    Hot Wheels Robotik T-Rex Ultimate Garaj GJL14
 2020-12-07 14:53  ✘     179.99    24 + 35 + 54 + 70 Parça Puzzle : Hot Wheels
 2020-08-04 09:38  ✘    1799.99    Hot Wheels Maceraya Başlangıç Garajı 4 Katlı GNL70
