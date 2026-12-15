@@ -85,7 +85,6 @@
 2023-05-10 10:18  ✔     109.99    Hot Wheels Skate Parmak Kaykay ve Ayakkabı Paketleri HGT46 - Double-Headed Demon
 2023-04-24 10:43  ✔     179.99    Hot Wheels Fast & Furious Temalı Arabalar HNR88 - Jby41 Datsun 240z Custom
 2023-03-14 14:38  ✔    1999.99    Hot Wheels Çember Pistli İftaiye İstasyonu HKX41
-2023-02-06 09:08  ✔     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn64 Oscar Mayer - All Fried Up
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hwn54 Duck Roll - Piran-Ahhhh
 2023-01-20 14:28  ✔     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Jcc65 Town Hauler - Dodge Ram Van
@@ -135,7 +134,6 @@
 2019-03-14 16:56  ✔     179.99    Hot Wheels Film Arabaları Özel Seri GDG83 - Jkx25 Spider-Man Cool-One
 2019-01-17 15:46  ✔     179.99    Hot Wheels Arabalar Özel Seri GDG44 - Jcb64 Toon'D 83 Chevy Silverado
 2018-11-21 12:10  ✔    1929.00    Hot Wheels Rock Monster Araba - Sarı
-2017-12-20 13:52  ✔     499.99    Hot Wheels Transporter Atlayış Seti DWN56
 2015-07-09 12:11  ✔    1299.99    Hot Wheels Mega Tır 
 2015-04-09 16:40  ✔    1549.00    1:24 Hot Wheels Uzaktan Kumandalı Araba - Drift Rod
 2015-01-16 13:01  ✔      89.99    Hot Wheels Tekli Arabalar  - Hkg97 Classic Tv Series Batmobile
@@ -406,6 +404,7 @@
 2023-03-14 14:38  ✘     699.99    Hot Wheels Build N Slam Kutu Oyunu HLX91
 2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Race Ace-Smash Race Challenge
 2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - 5alarm-Fire Crash Challenge
+2023-02-06 09:08  ✘     429.99    Hot Wheels Monster Trucks Arenada Mücadeleye Başlangıç Setleri HNB87 - Bone Shaker-The Press Challenge
 2023-01-20 14:28  ✘    1799.99    Hot Wheels City T-Rex Loop Ve Akrobasi Oyun Seti, 1 Oyuncak Arabalı Parkur Seti HKX42
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Hissy Fit-Ratical Racer
 2023-01-20 14:28  ✘     739.99    1:64 Hot Wheels Monster Trucks 2'li Paket FYJ64 - Buzz Lightyear-Zurg
@@ -528,6 +527,7 @@
 2018-08-08 18:36  ✘      89.99    36 Parça Puzzle : Hot Wheels 2 Arabalı
 2018-08-08 18:36  ✘      89.99    36 Parça Puzzle : Hot Wheels Arabalar
 2018-08-08 16:31  ✘      89.99    20 Parça Puzzle : Hot Wheels 8 Arabalı
+2017-12-20 13:52  ✘     499.99    Hot Wheels Transporter Atlayış Seti DWN56
 2015-04-09 16:40  ✘    1549.00    1:24 Hot Wheels Uzaktan Kumandalı Araba - Urban Agent
 2014-06-30 16:51  ✘     349.99    Hot  Wheels Renk Değiştiren Araçlar - Chrysler 300 Bling
 2014-06-30 16:51  ✘     349.99    Hot  Wheels Renk Değiştiren Araçlar - Cfm28 Baja Bone Shaker
