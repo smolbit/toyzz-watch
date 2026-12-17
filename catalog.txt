@@ -100,7 +100,6 @@
 2022-02-15 15:17  ✔    1999.99    Hot Wheels Çok Çemberli Yarış HDR83
 2022-02-15 15:17  ✔    1599.99    Hot Wheels Track Builder Unlimited Benzin Bidonu Akrobasi Seti HDX78
 2022-01-31 08:52  ✔     599.99    Hot Wheels Monster Trucks Kükreyen Arabalar Serisi HDX60 - 68-Yeşil
-2022-01-31 08:52  ✘     799.99    Hot Wheels Fırlatıcı ve Taşıyıcı Ejderha GTK42
 2021-03-09 08:28  ✔     257.99    Hot Wheels Vahşi Fırlatıcılar Serisi GVF41 - Dinozor
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl22 Meyers Manx
 2021-02-26 11:28  ✔     449.99  * Hot Wheels Boulevard Premium Araçlar GJT68 - Jbl21 Datsun 510 Wagon
@@ -143,6 +142,7 @@
 2013-09-30 10:16  ✔     349.99    Hot  Wheels 3'lü Araba Seti  - Farklılık Gösterebilir
 2013-04-19 12:52  ✔    1199.99    Hot  Wheels 10'lu Araba  - Karışık
 2011-07-22 13:08  ✔     699.99    Hot  Wheels 5'li Araba Seti  - Jkg13 Metro Sketch
+2026-12-03 09:08  ✘    2999.00    Hot Wheels Super Star Speeders Mavi Çöl Pisti Oyun Seti JMR29
 2026-12-03 09:08  ✘    1799.00    1:64 Hot Wheels Silver Serisi Zamac Die Cast Araba 6’lı Paket JPP84
 2026-12-03 09:08  ✘    1499.99    Mattel Brick Shop Hot Wheels Maserati Araba Yapım Seti 259 Parça JKR21
 2026-10-15 08:38  ✘    1499.99    Mattel Brick Shop Hot Wheels Lamborghini Huracan Sterrato JHG75
@@ -334,6 +334,7 @@
 2024-09-16 11:23  ✘     999.99    1:43 Hot Wheels Premium Nissan Skyline GT-R HMD47
 2024-09-16 11:23  ✘    1299.99    1:43 Hot Wheels Premium Mercedes AMG GT3 HMD44
 2024-08-12 09:13  ✘     139.99    Hot Wheels Halloween Tekli Arabalar DXT91 - Hvx10 Madfast
+2024-08-12 09:13  ✘     139.99    Hot Wheels Halloween Tekli Arabalar DXT91 - Hvx13 Muscle Bound
 2024-08-12 09:13  ✘     139.99    Hot Wheels Halloween Tekli Arabalar DXT91 - Jky45 Dodge Charger Stock-Car
 2024-07-18 11:53  ✘    3999.99    Hot Wheels Monster Trucks Charge  Chase Challenge Oyun Seti HXT05
 2024-07-12 11:23  ✘    1799.99    Hot Wheels Super Fast Anaokulu Çantası 2595
@@ -443,6 +444,7 @@
 2022-01-31 08:52  ✘     599.99    Hot Wheels Monster Trucks Kükreyen Arabalar Serisi HDX60 - Mega Wrex
 2022-01-31 08:52  ✘     599.99    Hot Wheels Monster Trucks Kükreyen Arabalar Serisi HDX60 - Big Foot Hmm53
 2022-01-31 08:52  ✘     599.99    Hot Wheels Monster Trucks Kükreyen Arabalar Serisi HDX60 - Hmm54 Gunkster
+2022-01-31 08:52  ✘     799.99    Hot Wheels Fırlatıcı ve Taşıyıcı Ejderha GTK42
 2022-01-31 08:52  ✘      71.99    Hot Wheels Track Builder Unlimited Düz Pist Seti HGK07 - Sarı
 2021-10-26 08:58  ✘    4999.99    Hot Wheels Monster Trucks Volkanik Alanda Macera Oyun Seti GYL14
 2021-10-26 08:58  ✘    2699.99    Hot Wheels Monster Trucks Araba Yiyen Mega Wrex GYL13
